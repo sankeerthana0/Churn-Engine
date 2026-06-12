@@ -1,0 +1,8 @@
+{
+  "name": "Customer Churn & Segmentation Analysis",
+  "description": "Interactive analytics platform featuring SQL data playground, Cohort heatmaps, RFM segmentation, a custom predictive churn classifier, and server-side Gemini powered retention copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
