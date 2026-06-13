@@ -284,13 +284,3 @@ Customer-Churn-Segmentation/
 
 ---
 
-## Resume Description
-
-**Customer Churn & Segmentation Analysis** | Python · SQL · Scikit-learn · Streamlit  
-Developed an end-to-end churn analytics platform integrating SQL-based customer analysis, cohort retention tracking, RFM segmentation, and ML-powered churn prediction to identify high-risk customers and optimize retention strategies through data-driven interventions.
-
----
-
-## License
-
-MIT License
